@@ -1,0 +1,26 @@
+.catalog-main-desktop {
+  width: 100vw;
+  min-height: 100vh;
+  background: linear-gradient(132deg,#f7f7ff 70%,#e5e5fa 100%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.hero {
+  text-align: center;
+  margin: 75px 0 38px 0;
+}
+.catalog-title {
+  font-size: 3.1rem;
+  font-weight: 900;
+  color: #4845bf;
+  letter-spacing: 1.2px;
+  margin-bottom: 14px;
+}
+.catalog-subtitle {
+  font-size: 1.45rem;
+  color: #918bb4;
+  font-weight: 600;
+  letter-spacing: .7px;
+}
+
