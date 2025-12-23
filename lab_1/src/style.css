@@ -12,10 +12,9 @@ body {
   display: flex;
   flex-direction: column;
   line-height: 1.6;
-  padding-bottom: 70px; /* Для мобильной навигации */
+  padding-bottom: 70px;
 }
 
-/* Шапка */
 .header {
   background: rgba(255, 255, 255, 0.95);
   backdrop-filter: blur(10px);
@@ -135,7 +134,6 @@ body {
   background: linear-gradient(135deg, #ff8a00 0%, #ff6b8b 100%);
 }
 
-/* Мобильная навигация */
 .mobile-nav {
   display: none;
   position: fixed;
@@ -200,7 +198,6 @@ body {
   background: linear-gradient(135deg, #ff8a00 0%, #ff6b8b 100%);
 }
 
-/* Герой-секция */
 .hero {
   text-align: center;
   padding: 60px 24px 40px;
@@ -226,7 +223,6 @@ body {
   margin: 0 auto;
 }
 
-/* Сетка товаров - 6 в строке на десктопе */
 .products-grid {
   display: grid;
   grid-template-columns: repeat(6, 1fr);
@@ -237,7 +233,6 @@ body {
   width: 100%;
 }
 
-/* Карточка товара */
 .product-card {
   background: white;
   border-radius: 18px;
@@ -270,7 +265,6 @@ body {
   transform: scale(1.08);
 }
 
-/* Бейдж скидки */
 .discount-badge {
   position: absolute;
   top: 14px;
@@ -285,7 +279,6 @@ body {
   box-shadow: 0 4px 12px rgba(255, 107, 107, 0.3);
 }
 
-/* Кнопка избранного на карточке */
 .product-fav-btn {
   position: absolute;
   top: 14px;
@@ -323,7 +316,6 @@ body {
   font-weight: 900;
 }
 
-/* Информация о товаре */
 .product-info {
   padding: 20px;
 }
@@ -372,7 +364,6 @@ body {
   font-weight: 500;
 }
 
-/* Кнопка добавления в корзину */
 .add-to-cart-btn {
   width: 100%;
   padding: 14px;
@@ -404,7 +395,6 @@ body {
   font-size: 1rem;
 }
 
-/* Подвал - элементы слева */
 .footer {
   background: #1a202c;
   color: #cbd5e0;
@@ -419,7 +409,7 @@ body {
 
 .footer-content {
   display: flex;
-  justify-content: flex-start; /* Сдвигаем влево */
+  justify-content: flex-start;
   align-items: center;
   flex-wrap: wrap;
   gap: 30px;
@@ -471,7 +461,6 @@ body {
   font-size: 1.2rem;
 }
 
-/* Модальное окно Cookie */
 .cookie-modal {
   display: none;
   position: fixed;
@@ -588,7 +577,6 @@ body {
 }
 
 @media (max-width: 768px) {
-  /* Скрываем кнопки в шапке на мобильных */
   .header-right {
     display: none;
   }
@@ -597,13 +585,11 @@ body {
     display: none;
   }
   
-  /* Показываем мобильную навигацию */
   .mobile-nav {
     display: flex;
     justify-content: space-around;
   }
   
-  /* 2 товара в ряд на планшетах */
   .products-grid {
     grid-template-columns: repeat(2, 1fr);
     gap: 20px;
@@ -630,7 +616,6 @@ body {
 }
 
 @media (max-width: 480px) {
-  /* 1 товар в ряду на телефонах */
   .products-grid {
     grid-template-columns: 1fr;
     max-width: 100%;
@@ -644,7 +629,7 @@ body {
   }
   
   .product-image {
-    height: 240px; /* Выше для лучшего отображения */
+    height: 240px;
   }
   
   .hero {
