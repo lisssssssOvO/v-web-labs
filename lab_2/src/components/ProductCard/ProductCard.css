@@ -1,0 +1,116 @@
+.product-card {
+  background: #fff;
+  border-radius: 24px;
+  box-shadow: 0 4px 38px #e6eaff95;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 480px;
+  width: 300px;
+  padding-right: 10px;
+  padding-left: 10px;
+  padding-top: 10px;
+}
+.product-card:hover {
+  box-shadow: 0 8px 44px #bdc4e750;
+  transform: translateY(-7px) scale(1.038);
+}
+.product-image {
+  height: 238px;
+  width: 100%;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg,#eaeaff 0%,#fafdff 100%);
+}
+.discount-badge {
+  position: absolute;
+  top: 18px;
+  left: 20px;
+  background: #ef3743;
+  color: #fff;
+  font-size: 1.12rem;
+  font-weight: 700;
+  border-radius: 10px;
+  padding: 6px 16px;
+  box-shadow: 0 2px 12px #fa8c8c30;
+  letter-spacing: .5px;
+}
+.product-fav-btn {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background: #f8f3f7;
+  border: none;
+  border-radius: 50%;
+  font-size: 26px;
+  padding: 11px 13px 8px 13px;
+  color: #aca4b8;
+  cursor: pointer;
+  transition: all 0.18s;
+}
+.product-fav-btn.active,
+.product-fav-btn:hover {
+  color: #e1526a;
+  background: #ffe9ef;
+}
+.product-image img {
+  width: 175px;
+  height: 175px;
+  object-fit: cover;
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 2px 18px #dee2ffbe;
+}
+.product-info {
+  padding: 30px 22px 20px 22px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  flex: 1 1 auto;
+}
+.product-name {
+  font-size: 1.44rem;
+  margin: 0 0 10px 0;
+  color: #25286a;
+}
+.product-desc {
+  font-size: 1.06rem;
+  color: #b0b5d1;
+  margin-bottom: 8px;
+}
+.prices {
+  margin-top: 12px;
+  margin-bottom: 21px;
+}
+.current-price {
+  font-size: 1.6rem;
+  font-weight: 900;
+  color: #574eea;
+  margin-right: 20px;
+}
+.old-price {
+  font-size: 1.1rem;
+  color: #b7b9ce;
+  text-decoration: line-through;
+}
+.add-to-cart-btn {
+  width: 100%;
+  background: linear-gradient(135deg,#6b70d6 0%,#7a38bc 100%);
+  color: #fff;
+  font-weight: 600;
+  font-size: 1.3rem;
+  border: none;
+  border-radius: 13px;
+  padding: 14px 0;
+  transition: background 0.18s, color 0.16s;
+  margin-top: 14px;
+  letter-spacing: 1px;
+  box-shadow: 0 2px 9px #e2deff60;
+}
+.add-to-cart-btn:hover {
+  background: linear-gradient(135deg,#7a38bc 0%,#6b70d6 100%);
+  color: #fff;
+}
