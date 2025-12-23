@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fashion Hub | Магазин одежды</title>
+  <link rel="stylesheet" href="src/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="header">
+    <div class="header-container">
+      <button class="icon-btn home-btn" title="Главная">
+        <i class="fas fa-home"></i>
+      </button>
+
+      <div class="search-container">
+        <i class="fas fa-search search-icon"></i>
+        <input type="text" id="search" placeholder="Найти худи, джинсы, платья...">
+      </div>
+
+      <div class="header-right">
+        <button class="icon-btn favorite-btn" title="Избранное">
+          <i class="fas fa-heart"></i>
+          <span class="favorite-count">0</span>
+        </button>
+        <button class="icon-btn cart-btn" title="Корзина">
+          <i class="fas fa-shopping-bag"></i>
+          <span class="cart-count">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <nav class="mobile-nav">
+    <button class="mobile-nav-btn home-btn-mobile">
+      <i class="fas fa-home"></i>
+      <span>Главная</span>
+    </button>
+    <button class="mobile-nav-btn favorite-btn-mobile">
+      <i class="fas fa-heart"></i>
+      <span>Избранное</span>
+      <span class="mobile-count favorite-count-mobile">0</span>
+    </button>
+    <button class="mobile-nav-btn cart-btn-mobile">
+      <i class="fas fa-shopping-bag"></i>
+      <span>Корзина</span>
+      <span class="mobile-count cart-count-mobile">0</span>
+    </button>
+  </nav>
+
+  <main class="main">
+    <div class="hero">
+      <h1 class="catalog-title">Новая коллекция</h1>
+      <p class="catalog-subtitle">Стильная одежда для каждого дня</p>
+    </div>
+    
+    <div class="products-grid">
+      <div class="product-card" data-name="худи оверсайз">
+        <div class="product-image">
+          <div class="discount-badge">-30%</div>
+          <img src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=400&auto=format&fit=crop&q=80" alt="Худи">
+          <button class="product-fav-btn" data-id="1">
+            <i class="far fa-heart"></i>
+          </button>
+        </div>
+        <div class="product-info">
+          <h3 class="product-name">Худи оверсайз</h3>
+          <p class="product-desc">Серый, хлопок 100%</p>
+          <div class="prices">
+            <span class="old-price">4 999 ₽</span>
+            <span class="current-price">3 499 ₽</span>
+          </div>
+          <button class="add-to-cart-btn">
+            <i class="fas fa-shopping-cart"></i>
+            Добавить в корзину
+          </button>
+        </div>
+      </div>
+
+      <div class="product-card" data-name="джинсы скинни">
+        <div class="product-image">
+          <img src="https://images.unsplash.com/photo-1542272604-787c3835535d?w=400&auto=format&fit=crop&q=80" alt="Джинсы">
+          <button class="product-fav-btn" data-id="2">
+            <i class="far fa-heart"></i>
+          </button>
+        </div>
+        <div class="product-info">
+          <h3 class="product-name">Джинсы скинни</h3>
+          <p class="product-desc">Синие, эластан 2%</p>
+          <div class="prices">
+            <span class="current-price">4 999 ₽</span>
+          </div>
+          <button class="add-to-cart-btn">
+            <i class="fas fa-shopping-cart"></i>
+            Добавить в корзину
+          </button>
+        </div>
+      </div>
+
+      <div class="product-card" data-name="платье миди">
+        <div class="product-image">
+          <div class="discount-badge">-20%</div>
+          <img src="https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=400&auto=format&fit=crop&q=80" alt="Платье">
+          <button class="product-fav-btn" data-id="3">
+            <i class="far fa-heart"></i>
+          </button>
+        </div>
+        <div class="product-info">
+          <h3 class="product-name">Платье миди</h3>
+          <p class="product-desc">Чёрное, атлас</p>
+          <div class="prices">
+            <span class="old-price">7 490 ₽</span>
+            <span class="current-price">5 990 ₽</span>
+          </div>
+          <button class="add-to-cart-btn">
+            <i class="fas fa-shopping-cart"></i>
+            Добавить в корзину
+          </button>
+        </div>
+      </div>
+
+      <div class="product-card" data-name="кроссовки">
+        <div class="product-image">
+          <img src="https://images.unsplash.com/photo-1549298916-b41d501d3772?w=400&auto=format&fit=crop&q=80" alt="Кроссовки">
+          <button class="product-fav-btn" data-id="4">
+            <i class="far fa-heart"></i>
+          </button>
+        </div>
+        <div class="product-info">
+          <h3 class="product-name">Кроссовки</h3>
+          <p class="product-desc">Белые, кожа</p>
+          <div class="prices">
+            <span class="current-price">6 499 ₽</span>
+          </div>
+          <button class="add-to-cart-btn">
+            <i class="fas fa-shopping-cart"></i>
+            Добавить в корзину
+          </button>
+        </div>
+      </div>
+
+      <div class="product-card" data-name="ветровка">
+        <div class="product-image">
+          <img src="https://images.unsplash.com/photo-1551028719-00167b16eac5?w=400&auto=format&fit=crop&q=80" alt="Ветровка">
+          <button class="product-fav-btn" data-id="5">
+            <i class="far fa-heart"></i>
+          </button>
+        </div>
+        <div class="product-info">
+          <h3 class="product-name">Ветровка</h3>
+          <p class="product-desc">Зелёная, непромокаемая</p>
+          <div class="prices">
+            <span class="current-price">4 200 ₽</span>
+          </div>
+          <button class="add-to-cart-btn">
+            <i class="fas fa-shopping-cart"></i>
+            Добавить в корзину
+          </button>
+        </div>
+      </div>
+
+      <div class="product-card" data-name="свитшот">
+        <div class="product-image">
+          <div class="discount-badge">-21%</div>
+          <img src="https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=400&auto=format&fit=crop&q=80" alt="Свитшот">
+          <button class="product-fav-btn" data-id="6">
+            <i class="far fa-heart"></i>
+          </button>
+        </div>
+        <div class="product-info">
+          <h3 class="product-name">Свитшот</h3>
+          <p class="product-desc">Бежевый, oversize</p>
+          <div class="prices">
+            <span class="old-price">3 799 ₽</span>
+            <span class="current-price">2 999 ₽</span>
+          </div>
+          <button class="add-to-cart-btn">
+            <i class="fas fa-shopping-cart"></i>
+            Добавить в корзину
+          </button>
+        </div>
+      </div>
+
+      <div class="product-card" data-name="футболка базовая">
+        <div class="product-image">
+          <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=400&auto=format&fit=crop&q=80" alt="Футболка">
+          <button class="product-fav-btn" data-id="7">
+            <i class="far fa-heart"></i>
+          </button>
+        </div>
+        <div class="product-info">
+          <h3 class="product-name">Футболка базовая</h3>
+          <p class="product-desc">Белая, хлопок</p>
+          <div class="prices">
+            <span class="current-price">1 499 ₽</span>
+          </div>
+          <button class="add-to-cart-btn">
+            <i class="fas fa-shopping-cart"></i>
+            Добавить в корзину
+          </button>
+        </div>
+      </div>
+
+      <div class="product-card" data-name="шорты джинсовые">
+        <div class="product-image">
+          <div class="discount-badge">-15%</div>
+          <img src="https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=400&auto=format&fit=crop&q=80" alt="Шорты">
+          <button class="product-fav-btn" data-id="8">
+            <i class="far fa-heart"></i>
+          </button>
+        </div>
+        <div class="product-info">
+          <h3 class="product-name">Шорты джинсовые</h3>
+          <p class="product-desc">Синие, деним</p>
+          <div class="prices">
+            <span class="old-price">3 499 ₽</span>
+            <span class="current-price">2 974 ₽</span>
+          </div>
+          <button class="add-to-cart-btn">
+            <i class="fas fa-shopping-cart"></i>
+            Добавить в корзину
+          </button>
+        </div>
+      </div>
+
+      <div class="product-card" data-name="юбка миди">
+        <div class="product-image">
+          <img src="https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=400&auto=format&fit=crop&q=80" alt="Юбка">
+          <button class="product-fav-btn" data-id="9">
+            <i class="far fa-heart"></i>
+          </button>
+        </div>
+        <div class="product-info">
+          <h3 class="product-name">Юбка миди</h3>
+          <p class="product-desc">Кремовая, лён</p>
+          <div class="prices">
+            <span class="current-price">3 799 ₽</span>
+          </div>
+          <button class="add-to-cart-btn">
+            <i class="fas fa-shopping-cart"></i>
+            Добавить в корзину
+          </button>
+        </div>
+      </div>
+
+      <div class="product-card" data-name="пиджак оверсайз">
+        <div class="product-image">
+          <div class="discount-badge">-25%</div>
+          <img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=400&auto=format&fit=crop&q=80" alt="Пиджак">
+          <button class="product-fav-btn" data-id="10">
+            <i class="far fa-heart"></i>
+          </button>
+        </div>
+        <div class="product-info">
+          <h3 class="product-name">Пиджак оверсайз</h3>
+          <p class="product-desc">Бежевый, шерсть</p>
+          <div class="prices">
+            <span class="old-price">8 999 ₽</span>
+            <span class="current-price">6 749 ₽</span>
+          </div>
+          <button class="add-to-cart-btn">
+            <i class="fas fa-shopping-cart"></i>
+            Добавить в корзину
+          </button>
+        </div>
+      </div>
+
+      <div class="product-card" data-name="кеды">
+        <div class="product-image">
+          <img src="https://images.unsplash.com/photo-1549298916-b41d501d3772?w=400&auto=format&fit=crop&q=80" alt="Кеды">
+          <button class="product-fav-btn" data-id="11">
+            <i class="far fa-heart"></i>
+          </button>
+        </div>
+        <div class="product-info">
+          <h3 class="product-name">Кеды</h3>
+          <p class="product-desc">Чёрные, текстиль</p>
+          <div class="prices">
+            <span class="current-price">3 599 ₽</span>
+          </div>
+          <button class="add-to-cart-btn">
+            <i class="fas fa-shopping-cart"></i>
+            Добавить в корзину
+          </button>
+        </div>
+      </div>
+
+      <div class="product-card" data-name="толстовка">
+        <div class="product-image">
+          <div class="discount-badge">-18%</div>
+          <img src="https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=400&auto=format&fit=crop&q=80" alt="Толстовка">
+          <button class="product-fav-btn" data-id="12">
+            <i class="far fa-heart"></i>
+          </button>
+        </div>
+        <div class="product-info">
+          <h3 class="product-name">Толстовка</h3>
+          <p class="product-desc">Серая, флис</p>
+          <div class="prices">
+            <span class="old-price">4 499 ₽</span>
+            <span class="current-price">3 689 ₽</span>
+          </div>
+          <button class="add-to-cart-btn">
+            <i class="fas fa-shopping-cart"></i>
+            Добавить в корзину
+          </button>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-content">
+        <span class="copyright">© 2025 Fashion Hub</span>
+        <div class="footer-links">
+          <a href="#" class="footer-link">Политика и безопасность</a>
+          <span class="separator">•</span>
+          <a href="#" class="footer-link cookie-link">Cookie</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <div class="cookie-modal" id="cookieModal">
+    <div class="cookie-content">
+      <div class="cookie-header">
+        <i class="fas fa-cookie-bite"></i>
+        <h3>Использование Cookie</h3>
+      </div>
+      <p>Мы используем файлы cookie для улучшения работы сайта. Продолжая использовать сайт, вы соглашаетесь с этим.</p>
+      <div class="cookie-buttons">
+        <button class="cookie-accept">
+          <i class="fas fa-check"></i> Принять всё
+        </button>
+        <button class="cookie-reject">Отклонить</button>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>
